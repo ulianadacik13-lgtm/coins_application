@@ -11,3 +11,6 @@ def show_coins():
     #      print(f'ім\'я - {i["name"]}\n'
     #           f'рік- {i["year"]}\n'
     #           f'країна- {i["country"]}\n ')
+
+def add_coins():
+    pass
